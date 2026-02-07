@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books</title>
+    <link rel="stylesheet" href="../src/css/bookPage.css">
+</head>
+<body>
+    
+    <form>
+    <input type="text" id="title" placeholder="title"><br><br>
+    <input type="text" id="author" placeholder="author"><br><br>
+    <input type="text" id="isbn" placeholder="isbn"><br><br>
+    <input type="text" id="copiesAvailable" placeholder="copiesAvailable"><br><br>
+    <button type="submit">Add the book</button>
+    </form>
+
+    <div class="search-container"><input type="text" id="searchInput" placeholder="Search book by id">
+        <button type="submit">getByIdBooks</button>
+        <button type="button" id="loadAllBtn">Get All Books</button> <!-- Naya button -->
+    </div>
+
+    <table id="bookId">
+        <thead>
+            <tr>
+                <th>title</th>
+                <th>author</th>
+                <th>isbn</th>
+                <th>copiesAvailable</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+        <!-- JS yahan rows add karega -->
+    </tbody>
+
+    </table>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script type="module" src="../src/main.js"></script>
+
+</body>
+</html>

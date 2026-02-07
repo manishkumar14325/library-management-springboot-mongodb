@@ -1,0 +1,188 @@
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    margin: 0;
+}
+
+/* Form container */
+form {
+    margin-top: 30px;
+    margin-left: 20px;
+    background: #ffffff;
+    padding: 35px 45px;
+    border-radius: 12px;
+    width: 320px;
+    height: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Input fields */
+form input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+form input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Button */
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+form button:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+}
+
+.search-container {
+  position: absolute;     /* ya fixed */
+  top: 10px;
+  right: 10px;
+
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Search container */
+div {
+
+  gap: 10px;
+  margin-top: 10px;
+  margin-right: 10px;
+}
+
+/* Search input */
+#searchInput {
+  width: 250px;
+  padding: 5px 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#searchInput:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.4);
+}
+
+/* Button */
+button {
+  padding: 10px 18px;
+  font-size: 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #43a047;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+/* Table container & styling */
+table {
+    width: 90%;               /* Table width */
+    margin: 20px auto;        /* Center align */
+    border-collapse: collapse; /* Remove double borders */
+    background-color: #fff;    /* White background */
+    border-radius: 8px;        /* Rounded corners */
+    overflow: hidden;          /* Rounded corners visible */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    font-family: Arial, sans-serif;
+}
+
+/* Table header */
+table thead th {
+    padding: 12px;
+    background-color: #007BFF; /* Blue header */
+    color: #fff;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* Table rows & cells */
+table tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd; /* Row separation */
+}
+
+/* Row hover effect */
+table tbody tr:hover {
+    background-color: #f1f1f1; /* Light gray hover */
+}
+
+/* Delete button inside table */
+.delete-btn {
+    padding: 5px 10px;
+    background-color: #dc3545; /* Red */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c82333; /* Darker red on hover */
+}
+
+/* Optional: Table responsive for small screens */
+@media screen and (max-width: 600px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    table thead tr {
+        display: none; /* hide header */
+    }
+
+    table tbody tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 10px;
+    }
+
+    table tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px;
+        border: none;
+        border-bottom: 1px solid #ddd;
+    }
+
+    table tbody td::before {
+        content: attr(data-label);
+        font-weight: bold;
+    }
+}
+

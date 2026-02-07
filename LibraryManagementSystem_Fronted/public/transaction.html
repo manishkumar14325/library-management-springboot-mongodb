@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../src/css/transaction.css">
+</head>
+<body>
+    <h1>📚 Transactions Management</h1>
+
+<p id="message"></p>
+
+<form id="transactionForm">
+    <select id="bookSelect" required>
+        <option value="">Select Book</option>
+    </select>
+
+    <select id="memberSelect" required>
+        <option value="">Select Member</option>
+    </select>
+
+    <button type="submit">Issue Book</button>
+</form>
+
+<br>
+
+<table border="1" width="100%">
+    <thead>
+        <tr>
+            <th>Transaction ID</th>
+            <th>Book</th>
+            <th>Member</th>
+            <th>Issue Date</th>
+            <th>Return Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="transactionTable"></tbody>
+</table>
+
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+ <script type="module" src="../src/main.js"></script>
+    
+</body>
+</html>
+
+
+
+

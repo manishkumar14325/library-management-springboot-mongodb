@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibraryManagementSystem</title>
+    <link rel="stylesheet" href="../src/css/landingPage.css">
+</head>
+<body>
+     <header>
+        <h1>Library Management System</h1>
+        <nav class="navbar">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+
+        <!-- RIGHT SIDE -->
+        <div class="auth">
+            <!-- LOGIN -->
+             <a href="#home">Home</a>
+             <a href="#" id="memberLink" >Member</a>
+             <a href="#" id="transactionLink" >Transaction</a>
+             <a href="#" id="bookLink">Books</a>
+             <a href="#" id="logoutBtn" style="display: none;">Logout</a>
+            <div class="dropdown">
+                <a href="#">Login</a>
+                <div class="card">
+                    <h3>Login</h3>
+                    <form id="loginForm">
+                    <input type="text" id="loginEmail" placeholder="Username">
+                    <input type="password" id="loginPassword" placeholder="Password">
+                    <button type="submit">Login</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- SIGNUP -->
+            <div class="dropdown">
+                <a href="#">Signup</a>
+                <div class="card">
+                    <h3>Signup</h3>
+                    <form id="signupForm">
+                    <input type="text" id="signupUsername" placeholder="Username">
+                    <input type="email" id="signupEmail" placeholder="Email">
+                    <input type="password" id="signupPassword" placeholder="Password">
+                    <button type="submit">Signup</button>
+
+                    </form>
+                    
+                </div>
+            </div>
+        </div>
+    </nav>
+    </header>
+
+    <section>
+        <h2>Manage Your Library Digitally</h2>
+        <p>
+            An industry-ready Library Management System built using
+            <strong>Spring Boot</strong>and <strong>MongoDB</strong>
+        </p>
+
+    </section>
+
+    <section id="features">
+        <h3>Core Features</h3>
+        <ul>
+            <li>Add and manage books</li>
+            <li>Track available copies</li>
+            <li>Issue and return books</li>
+            <li>REST API based architecture</li>
+        </ul>
+        <hr>
+
+    </section>
+
+
+    <!-- ABOUT -->
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      This system automates the management of library resources, making it easy to track books, users, and transactions efficiently.
+    </p>
+    <hr>
+  </section>
+<section id="home">
+  <p>Welcome to the Library!</p>
+  <p>Login to access your account</p>
+  <p>Check Available Books</p>
+  <p>Sign Up for a new account</p>
+  <p>Contact / Help</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Library Management System</p>
+    <p>Developed by Manish</p>
+  </footer>
+
+ <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+ <script type="module" src="../src/main.js"></script>
+
+
+</body>
+</html>
